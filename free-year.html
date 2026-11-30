@@ -151,6 +151,14 @@ progress{width:100%;height:10px;display:none;accent-color:#19a85b}
 .winBoard{margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border:1px dashed rgba(255,215,106,.5);border-radius:22px;padding:24px 28px;background:rgba(255,215,106,.06)}
 .winBoard h3{color:#fff;margin:8px 0 4px;font-size:24px}.winBoard p{margin:0;color:#c6d8d1;font-size:14px;max-width:560px}
 .winNext{text-align:right}.winNext small{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:#ffd76a;font-weight:800}.winNext b{font-size:24px;color:#fff}
+.levels.light{background:#faf8f3;color:#08271f}.levels.gold{background:radial-gradient(circle at 80% 0%,#ffe7a3,transparent 50%),linear-gradient(180deg,#fff6df,#fdecc4)}
+.levels.light .eyebrow{color:#8a6a1f}.levels.light .sub{color:#4d5f58}.levels.light h2{color:#08271f}
+.levels.light .level{background:#fff;border-color:#eadfc6;box-shadow:0 10px 30px rgba(60,40,0,.06)}.levels.light .level b{color:#08271f}.levels.light .level p{color:#51645e}.levels.light .levelTag{color:#087b43}
+.levels.light .prize{color:#087b43}.levels.light .prizePot{background:#062b22;border-color:#062b22}.levels.light p.small{color:#5b6d67!important}.levels.light #closesIn{color:#a2640e!important}
+.levels.light .winBoard{background:#062b22;border-color:#ffd76a}
+.teaser{display:flex;align-items:center;gap:16px;margin-top:22px;text-decoration:none;background:linear-gradient(135deg,#ffd76a,#f2a93b);color:#3a2500;border-radius:20px;padding:18px 24px;box-shadow:0 16px 40px rgba(242,169,59,.3)}
+.teaser .tIcon{font-size:30px}.teaser b{font-size:18px}.teaser .tGo{margin-left:auto;white-space:nowrap;background:#3a2500;color:#ffd76a;border-radius:999px;padding:10px 16px;font-weight:900;font-size:14px}
+@media(max-width:700px){.teaser{flex-wrap:wrap}.teaser .tGo{margin-left:0}}
 footer{padding:26px 0;color:#718079;font-size:12px}.footerRow{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}footer a{text-decoration:none}
 a:focus-visible,button:focus-visible{outline:3px solid #75d99d;outline-offset:3px}
 
@@ -169,7 +177,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #75d99d;outline-offset:3p
     <div class="eyebrow closes-hide">Zevli Creator Programme</div>
     <h1 id="heroTitle">Film 15 seconds with your pet. <em>Get a year of Plus free.</em></h1>
     <p class="lead" id="heroLead">Film 15 seconds with your dog or cat and tell people what you like about Zevli. Post it, send it to us, and we'll give you 12 months of Zevli Plus free.</p>
-    <div class="heroChecks closes-hide"><span><i class="dot">✓</i> No follower minimum</span><span><i class="dot">15s</i> Just 15 seconds</span><span><i class="dot">✓</i> Filmed on your phone</span><span><i class="dot">✓</i> No editing needed</span></div>
+    <div class="heroChecks closes-hide"><span><i class="dot">✓</i> No follower minimum</span><span><i class="dot">15s</i> Just 15 seconds</span><span><i class="dot">$</i> Win up to A$1,000</span><span><i class="dot">✓</i> No editing needed</span></div>
     <div class="heroBtns"><a class="cta closes-hide" href="#submit">Get my free year →</a><a class="cta ghost" href="https://zevli.onelink.me/5nWq/website">Download Zevli</a></div>
     <p class="small" style="margin-top:14px">Free to download. Zevli Plus starts with a 7-day free trial.</p>
   </div>
@@ -185,8 +193,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #75d99d;outline-offset:3p
   <div class="benefit"><div class="ico">★</div><h3>A full year of Plus</h3><p>Pet scores, health records, reminders and Smart Records, free for 12 months.</p></div>
   <div class="benefit"><div class="ico">✓</div><h3>No follower count</h3><p>Big account or brand new, everyone with a pet can take part.</p></div>
   <div class="benefit"><div class="ico">⏱</div><h3>15 seconds</h3><p>You and your pet, talking to the camera. Your honest take.</p></div>
-  <div class="benefit"><div class="ico">↗</div><h3>Get noticed</h3><p>Standout videos may earn a bonus or an invitation to work with us.</p></div>
+  <div class="benefit"><div class="ico">↗</div><h3>Win cash</h3><p>A$600 in awards every month, and A$1,000 for 1 million views.</p></div>
 </div></div>
+<div class="wrap"><a class="teaser" href="#awards"><span class="tIcon">🏆</span><span><b>Win cash every month.</b> A$600 in monthly awards, plus A$1,000 for any video that hits 1 million views.</span><span class="tGo">See the awards →</span></a></div>
 
 <section class="how closes-hide"><div class="wrap">
   <div class="center"><div class="eyebrow">How it works</div><h2>Five steps to a free year.</h2><p class="sub">Most people are done in an afternoon. We check every video, usually within 24 hours.</p></div>
@@ -244,7 +253,36 @@ a:focus-visible,button:focus-visible{outline:3px solid #75d99d;outline-offset:3p
   </div>
 </div></section>
 
-<section class="levels"><div class="wrap">
+<section class="levels light gold" id="awards"><div class="wrap">
+  <div class="center" style="margin-bottom:10px"><div class="eyebrow">Keep posting</div><h2>Zevli Monthly Awards</h2><p class="sub">Got your free year? Keep going. Every month we give prizes for the best Zevli videos.</p><div class="prizePot"><b>A$600</b><span>in awards every month</span><i>+</i><b>A$1,000</b><span>for 1 million views</span></div><p class="small" id="closesIn" style="color:#75d99d;font-weight:800;margin-top:10px"></p></div>
+  <div class="lvl3">
+    <div class="level"><span class="levelTag">Award</span><div class="prize">A$200</div><b>Best video</b><p>The video we love most. Honest, clear and fun to watch.</p></div>
+    <div class="level"><span class="levelTag">Award</span><div class="prize">A$200</div><b>Most views</b><p>The single post with the most views, 30 days after posting.</p></div>
+    <div class="level"><span class="levelTag">Award</span><div class="prize">A$200</div><b>Most posts</b><p>The most approved Zevli posts in the month. One post a day counts.</p></div>
+  </div>
+  <div class="miles">
+    <div class="milesHead"><span class="levelTag">View milestones · paid automatically</span><h3>Go viral, get paid.</h3><p>Any entered post that hits a milestone wins the bonus. No judging, no waiting for month end.</p></div>
+    <div class="mileGrid">
+      <div class="mile"><div class="mv">250K</div><div class="ml">views</div><div class="mp">A$250</div></div>
+      <div class="mile"><div class="mv">500K</div><div class="ml">views</div><div class="mp">A$500</div></div>
+      <div class="mile top"><div class="crown">THE BIG ONE</div><div class="mv">1M</div><div class="ml">views</div><div class="mp">A$1,000</div></div>
+    </div>
+    <div class="mileBar"><i></i><span style="left:25%">250K</span><span style="left:50%">500K</span><span style="left:100%">1M</span></div>
+  </div>
+  <div class="winBoard">
+    <div><span class="levelTag">Winners board</span><h3>This month's winners go up here.</h3><p>Every month we announce the Best video, Most views and Most posts winners on this page, with their videos.</p></div>
+    <div class="winNext"><small>Next winners announced</small><b id="nextWin"></b></div>
+  </div>
+  <div class="levelGrid">
+    <div class="level"><span class="levelTag">Step 1</span><b>Make a new video</b><p>Same rules as before: you, your pet, say what you like about Zevli. Make each one different.</p></div>
+    <div class="level"><span class="levelTag">Step 2</span><b>Post it</b><p>On TikTok or Instagram. Tag @zevli, end your caption with #ad and keep our link in your bio.</p></div>
+    <div class="level"><span class="levelTag">Step 3</span><b>Copy the link</b><p>Open your post, tap Share, then Copy link.</p></div>
+    <div class="level"><span class="levelTag">Step 4</span><b>Enter it below</b><p>Paste the link in the form. No need to upload the video again.</p></div>
+  </div>
+  <p class="small" style="color:#c6d8d1;margin-top:18px">Prizes and bonuses are gift cards, paid in your own currency at the same value. Milestone bonuses are paid on the highest milestone a post reaches within 30 days of posting (so 1M views pays A$1,000, not A$1,750), using one platform's own count, once per post. Winning videos may also be shown on Zevli's own channels. Posts need at least 1,000 views to win. Winners are chosen by Zevli and announced here on zevli.co in the first week of each month. One prize per person per month. Bought views or copied videos mean you're out. Zevli can use every entry in its own posts and ads.</p>
+</div></section>
+
+<section class="levels light"><div class="wrap">
   <div class="center" style="margin-bottom:10px"><div class="eyebrow">Tips</div><h2>Make it count.</h2><p class="sub">Keep it simple. Real beats polished.</p></div>
   <div class="lvl3" style="display:none">
     <div class="level"><span class="levelTag">Level 1</span><b>Pet Parent</b><p>Post one honest video with your pet and Zevli. Get 12 months of Zevli Plus free. Standout videos may earn a bonus.</p></div>
@@ -302,34 +340,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #75d99d;outline-offset:3p
 <div class="wrap"><p class="fine closes-hide">After 12 months, Zevli Plus renews at the normal price unless you cancel before then. We may decline videos that don't show you and your pet, don't mention Zevli, are under 15 seconds, aren't your own, or break these rules. Available in Australia, New Zealand, the United Kingdom, Ireland, the United States and Canada while this offer runs. We can end or pause the offer at any time. Videos sent before it ends will still be checked. Bonuses and invitations to work with Zevli are at Zevli's discretion.</p></div>
 </section>
 
-<section class="levels" id="awards"><div class="wrap">
-  <div class="center" style="margin-bottom:10px"><div class="eyebrow">Keep posting</div><h2>Zevli Monthly Awards</h2><p class="sub">Got your free year? Keep going. Every month we give prizes for the best Zevli videos.</p><div class="prizePot"><b>A$600</b><span>in awards every month</span><i>+</i><b>A$1,000</b><span>for 1 million views</span></div><p class="small" id="closesIn" style="color:#75d99d;font-weight:800;margin-top:10px"></p></div>
-  <div class="lvl3">
-    <div class="level"><span class="levelTag">Award</span><div class="prize">A$200</div><b>Best video</b><p>The video we love most. Honest, clear and fun to watch.</p></div>
-    <div class="level"><span class="levelTag">Award</span><div class="prize">A$200</div><b>Most views</b><p>The single post with the most views, 30 days after posting.</p></div>
-    <div class="level"><span class="levelTag">Award</span><div class="prize">A$200</div><b>Most posts</b><p>The most approved Zevli posts in the month. One post a day counts.</p></div>
-  </div>
-  <div class="miles">
-    <div class="milesHead"><span class="levelTag">View milestones · paid automatically</span><h3>Go viral, get paid.</h3><p>Any entered post that hits a milestone wins the bonus. No judging, no waiting for month end.</p></div>
-    <div class="mileGrid">
-      <div class="mile"><div class="mv">250K</div><div class="ml">views</div><div class="mp">A$250</div></div>
-      <div class="mile"><div class="mv">500K</div><div class="ml">views</div><div class="mp">A$500</div></div>
-      <div class="mile top"><div class="crown">THE BIG ONE</div><div class="mv">1M</div><div class="ml">views</div><div class="mp">A$1,000</div></div>
-    </div>
-    <div class="mileBar"><i></i><span style="left:25%">250K</span><span style="left:50%">500K</span><span style="left:100%">1M</span></div>
-  </div>
-  <div class="winBoard">
-    <div><span class="levelTag">Winners board</span><h3>This month's winners go up here.</h3><p>Every month we announce the Best video, Most views and Most posts winners on this page, with their videos.</p></div>
-    <div class="winNext"><small>Next winners announced</small><b id="nextWin"></b></div>
-  </div>
-  <div class="levelGrid">
-    <div class="level"><span class="levelTag">Step 1</span><b>Make a new video</b><p>Same rules as before: you, your pet, say what you like about Zevli. Make each one different.</p></div>
-    <div class="level"><span class="levelTag">Step 2</span><b>Post it</b><p>On TikTok or Instagram. Tag @zevli, end your caption with #ad and keep our link in your bio.</p></div>
-    <div class="level"><span class="levelTag">Step 3</span><b>Copy the link</b><p>Open your post, tap Share, then Copy link.</p></div>
-    <div class="level"><span class="levelTag">Step 4</span><b>Enter it below</b><p>Paste the link in the form. No need to upload the video again.</p></div>
-  </div>
-  <p class="small" style="color:#c6d8d1;margin-top:18px">Prizes and bonuses are gift cards, paid in your own currency at the same value. Milestone bonuses are paid on the highest milestone a post reaches within 30 days of posting (so 1M views pays A$1,000, not A$1,750), using one platform's own count, once per post. Winning videos may also be shown on Zevli's own channels. Posts need at least 1,000 views to win. Winners are chosen by Zevli and announced here on zevli.co in the first week of each month. One prize per person per month. Bought views or copied videos mean you're out. Zevli can use every entry in its own posts and ads.</p>
-</div></section>
+
 
 <section class="apply" id="enter"><div class="wrap applyGrid">
   <div>
